@@ -1,0 +1,24 @@
+# ============================================================
+# requirements.txt
+# AI Personal Life Coach — Python Backend Dependencies
+# Install with: pip install -r requirements.txt
+# ============================================================
+
+# Web Framework
+flask==3.0.3
+flask-cors==4.0.1
+
+# Anthropic Claude AI SDK
+anthropic==0.28.1
+
+# Background Scheduler for Notifications
+APScheduler==3.10.4
+
+# Twilio for SMS + WhatsApp
+twilio==9.2.3
+
+# Environment Variable Management
+python-dotenv==1.0.1
+
+# Production WSGI Server (for Render/Railway deployment)
+gunicorn==22.0.0

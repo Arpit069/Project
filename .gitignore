@@ -1,0 +1,37 @@
+# ============================================================
+# .gitignore — Files to NEVER push to GitHub
+# ============================================================
+
+# Environment variables (contains API keys!)
+.env
+
+# Python virtual environment folder
+venv/
+env/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# SQLite database (has user data — don't commit)
+*.db
+*.sqlite
+*.sqlite3
+
+# VS Code settings
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Logs
+*.log
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
